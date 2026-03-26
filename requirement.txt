@@ -1,0 +1,6 @@
+# requirements.txt
+
+ollama          # Ollama Python SDK to interact with local LLM models
+requests        # For fetching website content
+beautifulsoup4  # For parsing and cleaning HTML content
+ipython         # For displaying Markdown nicely in Jupyter Notebooks
